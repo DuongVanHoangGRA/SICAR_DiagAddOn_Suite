@@ -1,0 +1,851 @@
+DB996ArrayGroesse 32700
+ 
+KEYWORDs_for_DiagAddOn
+2022-02-24 Number_of_keywords: 40
+typeMessage
+typeSeq
+branchDistributor
+ilockManual
+ilockAuto
+limitManual
+transAuto
+sequence
+message
+CrossRefYes
+KEYWORD_11
+KEYWORD_12
+ilockNoSync
+ilockExtSync
+ilockExtInt
+twdRun
+twaRun
+setError
+stepNplus1
+KEYWORD_20
+stopPosExternReached
+watchdogTimeFault
+waitingTimeActive
+DB979 C:\Users\TIAPortal\Documents\DiagGenExports\DB0979_CommHMIBuffer_DB.xml
+DB979ArrayGroesse 1360
+KEYWORD_26
+DB992.DBX6.7: setErrorFault
+DB995ArrayGroesse 32700 (SK_Analyse , Array[0..32700] of Int)
+DB996ArrayGroesse 32700 (SK_Analyse , Array[0..32700] of Int)
+KEYWORD_30
+KEYWORD_31
+KEYWORD_32
+KEYWORD_33
+KEYWORD_34
+KEYWORD_35
+KEYWORD_36
+KEYWORD_37
+KEYWORD_38
+KEYWORD_39
+KEYWORD_40
+
+TYPE UDT 998
+{ S7_language := '9(1) Englisch (USA)  07.09.2022 15:00:29' }
+AUTHOR : SICAR
+FAMILY : SEQ_DIAG
+NAME : Message
+VERSION : 1.0
+ 
+ 
+STRUCT
+  System : WORD; 
+  no_1 : BOOL; 
+  no_2 : BOOL; 
+  no_3 : BOOL; 
+  no_4 : BOOL; 
+  no_5 : BOOL; 
+  no_6 : BOOL; 
+  no_7 : BOOL; 
+  no_8 : BOOL; 
+  no_9 : BOOL; 
+  no_10 : BOOL; 
+  no_11 : BOOL; 
+  no_12 : BOOL; 
+  no_13 : BOOL; 
+  no_14 : BOOL; 
+  no_15 : BOOL; 
+  no_16 : BOOL; 
+  no_17 : BOOL; 
+  no_18 : BOOL; 
+  no_19 : BOOL; 
+  no_20 : BOOL; 
+  no_21 : BOOL; 
+  no_22 : BOOL; 
+  no_23 : BOOL; 
+  no_24 : BOOL; 
+  no_25 : BOOL; 
+  no_26 : BOOL; 
+  no_27 : BOOL; 
+  no_28 : BOOL; 
+  no_29 : BOOL; 
+  no_30 : BOOL; 
+  no_31 : BOOL; 
+  no_32 : BOOL; 
+  no_33 : BOOL; 
+  no_34 : BOOL; 
+  no_35 : BOOL; 
+  no_36 : BOOL; 
+  no_37 : BOOL; 
+  no_38 : BOOL; 
+  no_39 : BOOL; 
+  no_40 : BOOL; 
+  no_41 : BOOL; 
+  no_42 : BOOL; 
+  no_43 : BOOL; 
+  no_44 : BOOL; 
+  no_45 : BOOL; 
+  no_46 : BOOL; 
+  no_47 : BOOL; 
+  no_48 : BOOL; 
+  no_49 : BOOL; 
+  no_50 : BOOL; 
+  no_51 : BOOL; 
+  no_52 : BOOL; 
+  no_53 : BOOL; 
+  no_54 : BOOL; 
+  no_55 : BOOL; 
+  no_56 : BOOL; 
+  no_57 : BOOL; 
+  no_58 : BOOL; 
+  no_59 : BOOL; 
+  no_60 : BOOL; 
+  no_61 : BOOL; 
+  no_62 : BOOL; 
+  no_63 : BOOL; 
+  no_64 : BOOL; 
+  no_65 : BOOL; 
+  no_66 : BOOL; 
+  no_67 : BOOL; 
+  no_68 : BOOL; 
+  no_69 : BOOL; 
+  no_70 : BOOL; 
+  no_71 : BOOL; 
+  no_72 : BOOL; 
+  no_73 : BOOL; 
+  no_74 : BOOL; 
+  no_75 : BOOL; 
+  no_76 : BOOL; 
+  no_77 : BOOL; 
+  no_78 : BOOL; 
+  no_79 : BOOL; 
+  no_80 : BOOL; 
+  no_81 : BOOL; 
+  no_82 : BOOL; 
+  no_83 : BOOL; 
+  no_84 : BOOL; 
+  no_85 : BOOL; 
+  no_86 : BOOL; 
+  no_87 : BOOL; 
+  no_88 : BOOL; 
+  no_89 : BOOL; 
+  no_90 : BOOL; 
+  no_91 : BOOL; 
+  no_92 : BOOL; 
+  no_93 : BOOL; 
+  no_94 : BOOL; 
+  no_95 : BOOL; 
+  no_96 : BOOL; 
+  no_97 : BOOL; 
+  no_98 : BOOL; 
+  no_99 : BOOL; 
+  no_100 : BOOL; 
+  no_101 : BOOL; 
+  no_102 : BOOL; 
+  no_103 : BOOL; 
+  no_104 : BOOL; 
+  no_105 : BOOL; 
+  no_106 : BOOL; 
+  no_107 : BOOL; 
+  no_108 : BOOL; 
+  no_109 : BOOL; 
+  no_110 : BOOL; 
+  no_111 : BOOL; 
+  no_112 : BOOL; 
+  no_113 : BOOL; 
+  no_114 : BOOL; 
+  no_115 : BOOL; 
+  no_116 : BOOL; 
+  no_117 : BOOL; 
+  no_118 : BOOL; 
+  no_119 : BOOL; 
+  no_120 : BOOL; 
+  no_121 : BOOL; 
+  no_122 : BOOL; 
+  no_123 : BOOL; 
+  no_124 : BOOL; 
+  no_125 : BOOL; 
+  no_126 : BOOL; 
+  no_127 : BOOL; 
+  no_128 : BOOL; 
+  no_129 : BOOL; 
+  no_130 : BOOL; 
+  no_131 : BOOL; 
+  no_132 : BOOL; 
+  no_133 : BOOL; 
+  no_134 : BOOL; 
+  no_135 : BOOL; 
+  no_136 : BOOL; 
+  no_137 : BOOL; 
+  no_138 : BOOL; 
+  no_139 : BOOL; 
+  no_140 : BOOL; 
+  no_141 : BOOL; 
+  no_142 : BOOL; 
+  no_143 : BOOL; 
+  no_144 : BOOL; 
+  no_145 : BOOL; 
+  no_146 : BOOL; 
+  no_147 : BOOL; 
+  no_148 : BOOL; 
+  no_149 : BOOL; 
+  no_150 : BOOL; 
+  no_151 : BOOL; 
+  no_152 : BOOL; 
+  no_153 : BOOL; 
+  no_154 : BOOL; 
+  no_155 : BOOL; 
+  no_156 : BOOL; 
+  no_157 : BOOL; 
+  no_158 : BOOL; 
+  no_159 : BOOL; 
+  no_160 : BOOL; 
+  no_161 : BOOL; 
+  no_162 : BOOL; 
+  no_163 : BOOL; 
+  no_164 : BOOL; 
+  no_165 : BOOL; 
+  no_166 : BOOL; 
+  no_167 : BOOL; 
+  no_168 : BOOL; 
+  no_169 : BOOL; 
+  no_170 : BOOL; 
+  no_171 : BOOL; 
+  no_172 : BOOL; 
+  no_173 : BOOL; 
+  no_174 : BOOL; 
+  no_175 : BOOL; 
+  no_176 : BOOL; 
+  no_177 : BOOL; 
+  no_178 : BOOL; 
+  no_179 : BOOL; 
+  no_180 : BOOL; 
+  no_181 : BOOL; 
+  no_182 : BOOL; 
+  no_183 : BOOL; 
+  no_184 : BOOL; 
+  no_185 : BOOL; 
+  no_186 : BOOL; 
+  no_187 : BOOL; 
+  no_188 : BOOL; 
+  no_189 : BOOL; 
+  no_190 : BOOL; 
+  no_191 : BOOL; 
+  no_192 : BOOL; 
+  no_193 : BOOL; 
+  no_194 : BOOL; 
+  no_195 : BOOL; 
+  no_196 : BOOL; 
+  no_197 : BOOL; 
+  no_198 : BOOL; 
+  no_199 : BOOL; 
+  no_200 : BOOL; 
+  no_201 : BOOL; 
+  no_202 : BOOL; 
+  no_203 : BOOL; 
+  no_204 : BOOL; 
+  no_205 : BOOL; 
+  no_206 : BOOL; 
+  no_207 : BOOL; 
+  no_208 : BOOL; 
+  no_209 : BOOL; 
+  no_210 : BOOL; 
+  no_211 : BOOL; 
+  no_212 : BOOL; 
+  no_213 : BOOL; 
+  no_214 : BOOL; 
+  no_215 : BOOL; 
+  no_216 : BOOL; 
+  no_217 : BOOL; 
+  no_218 : BOOL; 
+  no_219 : BOOL; 
+  no_220 : BOOL; 
+  no_221 : BOOL; 
+  no_222 : BOOL; 
+  no_223 : BOOL; 
+  no_224 : BOOL; 
+  no_225 : BOOL; 
+  no_226 : BOOL; 
+  no_227 : BOOL; 
+  no_228 : BOOL; 
+  no_229 : BOOL; 
+  no_230 : BOOL; 
+  no_231 : BOOL; 
+  no_232 : BOOL; 
+  no_233 : BOOL; 
+  no_234 : BOOL; 
+  no_235 : BOOL; 
+  no_236 : BOOL; 
+  no_237 : BOOL; 
+  no_238 : BOOL; 
+  no_239 : BOOL; 
+  no_240 : BOOL; 
+  no_241 : BOOL; 
+  no_242 : BOOL; 
+  no_243 : BOOL; 
+  no_244 : BOOL; 
+  no_245 : BOOL; 
+  no_246 : BOOL; 
+  no_247 : BOOL; 
+  no_248 : BOOL; 
+  no_249 : BOOL; 
+  no_250 : BOOL; 
+  no_251 : BOOL; 
+  no_252 : BOOL; 
+  no_253 : BOOL; 
+  no_254 : BOOL; 
+  no_255 : BOOL; 
+  no_256 : BOOL; 
+  no_257 : BOOL; 
+  no_258 : BOOL; 
+  no_259 : BOOL; 
+  no_260 : BOOL; 
+  no_261 : BOOL; 
+  no_262 : BOOL; 
+  no_263 : BOOL; 
+  no_264 : BOOL; 
+  no_265 : BOOL; 
+  no_266 : BOOL; 
+  no_267 : BOOL; 
+  no_268 : BOOL; 
+  no_269 : BOOL; 
+  no_270 : BOOL; 
+  no_271 : BOOL; 
+  no_272 : BOOL; 
+  no_273 : BOOL; 
+  no_274 : BOOL; 
+  no_275 : BOOL; 
+  no_276 : BOOL; 
+  no_277 : BOOL; 
+  no_278 : BOOL; 
+  no_279 : BOOL; 
+  no_280 : BOOL; 
+  no_281 : BOOL; 
+  no_282 : BOOL; 
+  no_283 : BOOL; 
+  no_284 : BOOL; 
+  no_285 : BOOL; 
+  no_286 : BOOL; 
+  no_287 : BOOL; 
+  no_288 : BOOL; 
+  no_289 : BOOL; 
+  no_290 : BOOL; 
+  no_291 : BOOL; 
+  no_292 : BOOL; 
+  no_293 : BOOL; 
+  no_294 : BOOL; 
+  no_295 : BOOL; 
+  no_296 : BOOL; 
+  no_297 : BOOL; 
+  no_298 : BOOL; 
+  no_299 : BOOL; 
+  no_300 : BOOL; 
+  no_301 : BOOL; 
+  no_302 : BOOL; 
+  no_303 : BOOL; 
+  no_304 : BOOL; 
+  no_305 : BOOL; 
+  no_306 : BOOL; 
+  no_307 : BOOL; 
+  no_308 : BOOL; 
+  no_309 : BOOL; 
+  no_310 : BOOL; 
+  no_311 : BOOL; 
+  no_312 : BOOL; 
+  no_313 : BOOL; 
+  no_314 : BOOL; 
+  no_315 : BOOL; 
+  no_316 : BOOL; 
+  no_317 : BOOL; 
+  no_318 : BOOL; 
+  no_319 : BOOL; 
+  no_320 : BOOL; 
+  no_321 : BOOL; 
+  no_322 : BOOL; 
+  no_323 : BOOL; 
+  no_324 : BOOL; 
+  no_325 : BOOL; 
+  no_326 : BOOL; 
+  no_327 : BOOL; 
+  no_328 : BOOL; 
+  no_329 : BOOL; 
+  no_330 : BOOL; 
+  no_331 : BOOL; 
+  no_332 : BOOL; 
+  no_333 : BOOL; 
+  no_334 : BOOL; 
+  no_335 : BOOL; 
+  no_336 : BOOL; 
+  no_337 : BOOL; 
+  no_338 : BOOL; 
+  no_339 : BOOL; 
+  no_340 : BOOL; 
+  no_341 : BOOL; 
+  no_342 : BOOL; 
+  no_343 : BOOL; 
+  no_344 : BOOL; 
+  no_345 : BOOL; 
+  no_346 : BOOL; 
+  no_347 : BOOL; 
+  no_348 : BOOL; 
+  no_349 : BOOL; 
+  no_350 : BOOL; 
+  no_351 : BOOL; 
+  no_352 : BOOL; 
+  no_353 : BOOL; 
+  no_354 : BOOL; 
+  no_355 : BOOL; 
+  no_356 : BOOL; 
+  no_357 : BOOL; 
+  no_358 : BOOL; 
+  no_359 : BOOL; 
+  no_360 : BOOL; 
+  no_361 : BOOL; 
+  no_362 : BOOL; 
+  no_363 : BOOL; 
+  no_364 : BOOL; 
+  no_365 : BOOL; 
+  no_366 : BOOL; 
+  no_367 : BOOL; 
+  no_368 : BOOL; 
+  no_369 : BOOL; 
+  no_370 : BOOL; 
+  no_371 : BOOL; 
+  no_372 : BOOL; 
+  no_373 : BOOL; 
+  no_374 : BOOL; 
+  no_375 : BOOL; 
+  no_376 : BOOL; 
+  no_377 : BOOL; 
+  no_378 : BOOL; 
+  no_379 : BOOL; 
+  no_380 : BOOL; 
+  no_381 : BOOL; 
+  no_382 : BOOL; 
+  no_383 : BOOL; 
+  no_384 : BOOL; 
+  no_385 : BOOL; 
+  no_386 : BOOL; 
+  no_387 : BOOL; 
+  no_388 : BOOL; 
+  no_389 : BOOL; 
+  no_390 : BOOL; 
+  no_391 : BOOL; 
+  no_392 : BOOL; 
+  no_393 : BOOL; 
+  no_394 : BOOL; 
+  no_395 : BOOL; 
+  no_396 : BOOL; 
+  no_397 : BOOL; 
+  no_398 : BOOL; 
+  no_399 : BOOL; 
+  no_400 : BOOL; 
+  no_401 : BOOL; 
+  no_402 : BOOL; 
+  no_403 : BOOL; 
+  no_404 : BOOL; 
+  no_405 : BOOL; 
+  no_406 : BOOL; 
+  no_407 : BOOL; 
+  no_408 : BOOL; 
+  no_409 : BOOL; 
+  no_410 : BOOL; 
+  no_411 : BOOL; 
+  no_412 : BOOL; 
+  no_413 : BOOL; 
+  no_414 : BOOL; 
+  no_415 : BOOL; 
+  no_416 : BOOL; 
+  no_417 : BOOL; 
+  no_418 : BOOL; 
+  no_419 : BOOL; 
+  no_420 : BOOL; 
+  no_421 : BOOL; 
+  no_422 : BOOL; 
+  no_423 : BOOL; 
+  no_424 : BOOL; 
+  no_425 : BOOL; 
+  no_426 : BOOL; 
+  no_427 : BOOL; 
+  no_428 : BOOL; 
+  no_429 : BOOL; 
+  no_430 : BOOL; 
+  no_431 : BOOL; 
+  no_432 : BOOL; 
+  no_433 : BOOL; 
+  no_434 : BOOL; 
+  no_435 : BOOL; 
+  no_436 : BOOL; 
+  no_437 : BOOL; 
+  no_438 : BOOL; 
+  no_439 : BOOL; 
+  no_440 : BOOL; 
+  no_441 : BOOL; 
+  no_442 : BOOL; 
+  no_443 : BOOL; 
+  no_444 : BOOL; 
+  no_445 : BOOL; 
+  no_446 : BOOL; 
+  no_447 : BOOL; 
+  no_448 : BOOL; 
+  no_449 : BOOL; 
+  no_450 : BOOL; 
+  no_451 : BOOL; 
+  no_452 : BOOL; 
+  no_453 : BOOL; 
+  no_454 : BOOL; 
+  no_455 : BOOL; 
+  no_456 : BOOL; 
+  no_457 : BOOL; 
+  no_458 : BOOL; 
+  no_459 : BOOL; 
+  no_460 : BOOL; 
+  no_461 : BOOL; 
+  no_462 : BOOL; 
+  no_463 : BOOL; 
+  no_464 : BOOL; 
+  no_465 : BOOL; 
+  no_466 : BOOL; 
+  no_467 : BOOL; 
+  no_468 : BOOL; 
+  no_469 : BOOL; 
+  no_470 : BOOL; 
+  no_471 : BOOL; 
+  no_472 : BOOL; 
+  no_473 : BOOL; 
+  no_474 : BOOL; 
+  no_475 : BOOL; 
+  no_476 : BOOL; 
+  no_477 : BOOL; 
+  no_478 : BOOL; 
+  no_479 : BOOL; 
+  no_480 : BOOL; 
+  no_481 : BOOL; 
+  no_482 : BOOL; 
+  no_483 : BOOL; 
+  no_484 : BOOL; 
+  no_485 : BOOL; 
+  no_486 : BOOL; 
+  no_487 : BOOL; 
+  no_488 : BOOL; 
+  no_489 : BOOL; 
+  no_490 : BOOL; 
+  no_491 : BOOL; 
+  no_492 : BOOL; 
+  no_493 : BOOL; 
+  no_494 : BOOL; 
+  no_495 : BOOL; 
+  no_496 : BOOL; 
+  no_497 : BOOL; 
+  no_498 : BOOL; 
+  no_499 : BOOL; 
+  no_500 : BOOL; 
+  no_501 : BOOL; 
+  no_502 : BOOL; 
+  no_503 : BOOL; 
+  no_504 : BOOL; 
+  no_505 : BOOL; 
+  no_506 : BOOL; 
+  no_507 : BOOL; 
+  no_508 : BOOL; 
+  no_509 : BOOL; 
+  no_510 : BOOL; 
+  no_511 : BOOL; 
+  no_512 : BOOL; 
+  System_1 : Array[1..32] of WORD;  //Flankenmerker mit Status
+  System_2 : Array[1..32] of WORD;  //Flankenmerker zyklisch
+  System_3 : Array[1..32] of WORD;  //Hilfsmerker Reserve
+  System_spare_258 : WORD; 
+  param_message_FB_no : WORD;  //Nummer des parametrierbaren Meldebausteins (FBx)
+  OM_select_automatic : BOOL;  //BA_SK Bit 0: BA_Automatik (Vorwahl)
+  OM_select_inching_mode : BOOL;  //BA_SK Bit 1: BA_Tippen (Vorwahl)
+  OM_select_manual : BOOL;  //BA_SK Bit 2: BA_Hand (Vorwahl)
+  OM_step_plus_1 : BOOL;  //BA_SK Bit 3: BA_Schritt_plus_1
+  OM_start : BOOL;  //BA_SK Bit 4: BA_Start
+  OM_acknowledgement_flag : BOOL;  //BA_SK Bit 5: BA_Quittierung
+  OM_clock_pulse : BOOL;  //BA_SK Bit 6: BA_Takt
+  OM_synchronize : BOOL;  //BA_SK Bit 7: BA_Synchronisation
+  OM_pulse_reset : BOOL;  //Impuls Stoerung quittieren
+  OM_pulse_OM_clock_pulse : BOOL;  //Impuls Takt
+  OM_disable_interlock : BOOL;  //Sicherheit ueberbrueckt
+  OM_spare_12 : BOOL; 
+  OM_automtic : BOOL;  //BA Automatik aktiv
+  OM_inching_mode : BOOL;  //BA Tippen aktiv
+  OM_manual : BOOL;  //BA Hand aktiv
+  OM_spare_16 : BOOL; 
+  LAD_AUX : BOOL; 
+  OM_spare_18 : BOOL; 
+  OM_spare_19 : BOOL; 
+  OM_spare_20 : BOOL; 
+  OM_spare_21 : BOOL; 
+  OM_spare_22 : BOOL; 
+  OM_spare_23 : BOOL; 
+  OM_spare_24 : BOOL; 
+  OM_spare_25 : BOOL; 
+  OM_spare_26 : BOOL; 
+  OM_spare_27 : BOOL; 
+  OM_spare_28 : BOOL; 
+  OM_spare_29 : BOOL; 
+  OM_spare_30 : BOOL; 
+  OM_spare_31 : BOOL; 
+  OM_spare_32 : BOOL; 
+  User_Logic_control_activ : BOOL;  //Anwender-Info: FB-Verknuepfungssteuerung aktiv
+  User_LC_build_fault : BOOL;  //Anwender-Info: FB-Verknuepfungssteuerung bildet Sammelstoerung
+  User_fault : BOOL;  //Anwender-Info: Sammelstoerung
+  User_pult_fault : BOOL;  //Anwender-Info: Impuls Stoerung kommt
+  User_spare_5 : BOOL; 
+  User_spare_6 : BOOL; 
+  User_spare_7 : BOOL; 
+  User_spare_8 : BOOL; 
+  User_spare_9 : BOOL; 
+  User_spare_10 : BOOL; 
+  User_spare_11 : BOOL; 
+  User_spare_12 : BOOL; 
+  User_spare_13 : BOOL; 
+  User_spare_14 : BOOL; 
+  User_spare_15 : BOOL; 
+  User_spare_16 : BOOL; 
+  User_spare_17 : BOOL; 
+  User_spare_18 : BOOL; 
+  User_spare_19 : BOOL; 
+  User_spare_20 : BOOL; 
+  User_spare_21 : BOOL; 
+  User_spare_22 : BOOL; 
+  User_spare_23 : BOOL; 
+  User_spare_24 : BOOL; 
+  User_spare_25 : BOOL; 
+  User_spare_26 : BOOL; 
+  User_spare_27 : BOOL; 
+  User_spare_28 : BOOL; 
+  User_spare_29 : BOOL; 
+  User_spare_30 : BOOL; 
+  User_spare_31 : BOOL; 
+  User_spare_32 : BOOL; 
+  movementsbutton : WORD;  //Bewegungstasten
+  movement_no : BYTE;  //Bewegungsnummer fuer Hand
+  System_spare_273 : BYTE; 
+  System_spare_274_0 : BOOL; 
+  System_spare_274_1 : BOOL; 
+  System_spare_274_2 : BOOL; 
+  System_spare_274_3 : BOOL; 
+  System_spare_274_4 : BOOL; 
+  System_spare_274_5 : BOOL; 
+  System_spare_274_6 : BOOL; 
+  System_spare_274_7 : BOOL; 
+  System_spare_275_0 : BOOL; 
+  System_spare_275_1 : BOOL; 
+  System_spare_275_2 : BOOL; 
+  System_spare_275_3 : BOOL; 
+  System_spare_275_4 : BOOL; 
+  System_spare_275_5 : BOOL; 
+  System_spare_275_6 : BOOL; 
+  System_spare_275_7 : BOOL; 
+  System_spare_276_0 : BOOL; 
+  System_spare_276_1 : BOOL; 
+  System_spare_276_2 : BOOL; 
+  System_spare_276_3 : BOOL; 
+  System_spare_276_4 : BOOL; 
+  System_spare_276_5 : BOOL; 
+  System_spare_276_6 : BOOL; 
+  System_spare_276_7 : BOOL; 
+  System_spare_277_0 : BOOL; 
+  System_spare_277_1 : BOOL; 
+  System_spare_277_2 : BOOL; 
+  System_spare_277_3 : BOOL; 
+  System_spare_277_4 : BOOL; 
+  System_spare_277_5 : BOOL; 
+  System_spare_277_6 : BOOL; 
+  System_spare_277_7 : BOOL; 
+  System_spare_278 : WORD; 
+  System_spare_280 : BYTE; 
+  System_spare_281 : BYTE; 
+  System_spare_282 : BYTE; 
+  System_spare_283 : BYTE; 
+  System_spare_284 : BYTE; 
+  System_spare_285 : BYTE; 
+  System_spare_286 : BYTE; 
+  System_spare_287 : BYTE; 
+  System_spare_288 : BYTE; 
+  System_spare_289 : BYTE; 
+  System_spare_290 : WORD; 
+  System_spare_292 : WORD; 
+  System_spare_294 : WORD; 
+  System_spare_296 : WORD; 
+  System_spare_298 : WORD; 
+END_STRUCT
+END_TYPE
+TYPE UDT 999
+{ S7_language := '9(1) Englisch (USA)  07.09.2022 15:00:29' }
+AUTHOR : SICAR
+FAMILY : SEQ_DIAG
+NAME : Message
+VERSION : 1.0
+ 
+ 
+STRUCT
+  sequenceBlockNumber : INT;  //Sequence block number
+  waitingTime : INT;  //Default Waiting time
+  watchdogTime : INT;  //Default Watchdog time, Voreinstellung Ueberwachungszeit
+  LAD_AUX : BOOL;  //Log 1 for LAD programming
+  stepChangeActive : BOOL; 
+  stepMarkerOld : BOOL; 
+  SyncRequested : BOOL; 
+  SetErrorDelayedActive : BOOL; 
+  motionButtonExt : BOOL; 
+  Sync_2x : BOOL; 
+  StepPerCycle_3x : BOOL; 
+  branchDistributor : BYTE;  //Branchdistributor
+  OM_SB_Automatic : BOOL;  //OM Sequenceblock Automatic
+  OM_SB_Inching : BOOL;  //OM Sequenceblock Inching
+  OM_SB_Manual : BOOL;  //OM Sequenceblock Manual
+  OM_SB_Inching_plus1 : BOOL;  //OM Sequenceblock Inching + 1
+  OM_SB_Stop_request : BOOL;  //OM Sequenceblock Stop request
+  OM_SB_Stop_Pos_reached : BOOL;  //OM Sequenceblock Stop_Pos_reached
+  Trigger_Execution_Manual : BOOL;  //Trigger Execution Manual
+  Trigger_Sync_Auto : BOOL;  //Trigger Synchronisation Automatic
+  Init_Sync_1Zyk : BOOL; 
+  Init_ok : BOOL;  //Initialisation finished
+  StepPerCycle_2x : BOOL;  //2x Step per cycle
+  stepActive : BOOL;  //Step active
+  watchdogTimeFault : BOOL;  //Watchdog time fault
+  FB_SynAuto_oneStep : BOOL;  //Synchronisation only one 1 Step executable
+  FB_SynAuto_multipleSteps : BOOL;  //Synchronisation more than 1 Step executable
+  waitingTimeActive : BOOL;  //Waiting time activ
+  stepNplus1 : BYTE;  //Step n+1
+  FB_SynAuto : BYTE;  //Feedback Step Synchronisation
+  stepN : BYTE;  //Step n
+  stepNminus1 : BYTE;  //Step n-1
+  twaSetpoint : WORD;  //Setpoint Waitingtime
+  twdSetpoint : WORD;  //Setpoint Watchdogtime
+  twaActualValue : WORD;  //Actual Value Waitingtime
+  twdActualValue : WORD;  //Actual Value Watchdogtime
+  motionButton : BOOL; 
+  ilockNoSync : BOOL;  //Release hardware Sync=0 TWD=1
+  ilockExtSync : BOOL;  //External synchronisation conditions Sync=1 TWD=0
+  ilockExtInt : BOOL;  //External interlocking conditions Sync=0 TWD=0
+  stopPosExternReached : BOOL;  //Stop Position external sequence reached
+  motionButtonVisu : BOOL; 
+  twdRun : BOOL;  //Stop Watchdog Time
+  twaRun : BOOL;  //Stop Waiting Time
+  ilockManual : BOOL;  //Interlock manual
+  ilockAuto : BOOL;  //Interlock auto
+  limitManual : BOOL;  //Limit condition manual
+  transAuto : BOOL;  //Transition auto
+  setError : BOOL;  //Set Immediate Error
+  twaElapsed : BOOL;  //Waiting time elapsed
+  twdError : BOOL;  //Watchdog time elapsed
+  twaActive : BOOL;  //Waiting time active, Wartezeit aktiv
+  stopInStepN : BYTE;  //Stop in Step_n, 0=Immediate Stop, 255=Finish actual step, 1.
+  Save_DIB7_FC976 : BYTE; 
+  PS_ILOCK_Manual : BOOL;  //Permanent Step Interlock Manual
+  PS_ILOCK_Auto : BOOL;  //Permanent Step Interlock Automatic
+  PS_EXT_SYNC : BOOL;  //Permanent Step External synchronisation conditions Sync=1 TWD=0
+  PS_EXT_INT : BOOL;  //Permanent Step External interlocking conditions Sync=0 TWD=0
+  PS_SET_Error : BOOL;  //Permanent Step Set Error
+  PS_ILOCK_No_Sync : BOOL;  //Permanent Step Interlock no Sync
+  PS_TWD_Stop : BOOL;  //Permanent Step Watchdogtime Stop
+  PS_TWA_Stop : BOOL;  //Permanent Step Waitingtime Stop
+  lastStepAuto : BYTE; 
+  First_sync_Step : BYTE;  //1. synchronized step
+  Second_sync_Step : BYTE;  //2. synchronized step
+  Spare_300 : BYTE; 
+  HoldInStepN_Not_255_0 : BOOL; 
+  ctransAuto : BOOL; 
+  spare31_2 : BOOL; 
+  spare31_3 : BOOL; 
+  spare31_4 : BOOL; 
+  spare31_5 : BOOL; 
+  spare31_6 : BOOL; 
+  spare31_7 : BOOL; 
+  Movementpicture_Button : WORD; 
+  pos_Pulse_OM_Automatic : BOOL; 
+  pos_Pulse_OM_Inching : BOOL; 
+  pos_Pulse_OM_Manual : BOOL; 
+  pos_Pulse_OM_InchPlus1 : BOOL; 
+  pos_Pulse_OM_Start : BOOL; 
+  pos_Pulse_OM_Ack : BOOL; 
+  pos_Pulse_OM_Clock : BOOL; 
+  pos_Pulse_OM_Sync : BOOL; 
+  Edge_OM_Automatic : BOOL; 
+  Edge_OM_Inching : BOOL; 
+  Edge_OM_Manual : BOOL; 
+  Edge_OM_InchPlus1 : BOOL; 
+  Edge_OM_Start : BOOL; 
+  Edge_OM_Ack : BOOL; 
+  Edge_OM_Clock : BOOL; 
+  Edge_OM_Synchron : BOOL; 
+  pos_Pulse_Sys : BYTE; 
+  Edge_Sys : BYTE; 
+  neg_Pulse_SYS_Auto : BOOL; 
+  neg_Pulse_SYS_Inching : BOOL; 
+  neg_Pulse_SYS_Manual : BOOL; 
+  neg_Pulse_SYS_InchPlus1 : BOOL; 
+  neg_Pulse_SYS_Start : BOOL; 
+  neg_Pulse_SYS_Ack : BOOL; 
+  neg_Pulse_SYS_Clock : BOOL; 
+  neg_Pulse_SYS_Sync : BOOL; 
+  neg_Pulse_OM_Automatic : BOOL; 
+  neg_Pulse_OM_Inching : BOOL; 
+  neg_Pulse_OM_Mauual : BOOL; 
+  neg_Pulse_OM_InchPlus1 : BOOL; 
+  neg_Pulse_OM_Start : BOOL; 
+  neg_Pulse_OM_Ack : BOOL; 
+  neg_Pulse_OM_Clock : BOOL; 
+  neg_Pulse_OM_Synchron : BOOL; 
+  Syn_Manual_Buffer : Array[1..16] of BYTE; 
+  FB_Sync_Auto : Array[1..255] of BOOL;  //Sync possibility step 1..255
+  stepMarker : Array[1..255] of BOOL;  //Stepmarker 1..255
+  Syn_HM_Step : Array[1..255] of BOOL;  //Sync scanned steps HM 1..255
+  Step_act : Array[1..255] of BOOL;  //Bit pattern step 1..255
+  Syn_M_All_8L_1L : BYTE; 
+  Syn_M_All_8R_1R : BYTE; 
+  LIMIT_M_8L_1L : BYTE; 
+  LIMIT_M_8R_1R : BYTE; 
+  SYN_M_Selektiv_8L_1L : BYTE; 
+  SYN_M_Selektiv_8R_1R : BYTE; 
+  SB_Workmarker : BYTE; 
+  currentSyncStep : BYTE; 
+  OM_Marker : BYTE; 
+  CounterForcedReset : BYTE; 
+  LAD_HM_PS1 : BYTE;  //LAD aux marker for line break, permanentstep
+  LAD_HM_PS2 : BYTE;  //LAD aux marker for line break, permanentstep
+  LAD_HM_Step_1 : BYTE;  //LAD aux marker for line break
+  LAD_HM_Step_2 : BYTE;  //LAD aux marker for line break
+  LAD_HM_Step_3 : BYTE;  //LAD aux marker for line break
+  LAD_HM_Step_4 : BYTE;  //LAD aux marker for line break
+  LAD_HM_Step_5 : BYTE;  //LAD aux marker for line break
+  LAD_HM_Step_6 : BYTE;  //LAD aux marker for line break
+  Parameterizable_SB : WORD;  //DBW138 = Handshake parameterizable sequence block
+  stepFault : Array[1..255] of BOOL;  //Bitinfo step 1..255 step error
+  TWD_meas_req_all_step : BOOL;  //watchdogtime measuring request all steps
+  TWD_meas_res_req_all_step : BOOL;  //watchdogtime measuring reset request all steps
+  TWD_measuring_activ : BOOL;  //watchdogtime measuring activ
+  TWD_measuring_running : BOOL;  //watchdogtime measuring running
+  TWD_measuring_newStep : BOOL;  //watchdogtime measuring new step
+  TWD_meas_req_clear_setp : BOOL;  //edge watchdogtime measuring request all steps
+  TWD_meas_spare : BOOL;  //edge watchdogtime measuring reset request all steps
+  TWD_measuring_preset_only_max : BOOL; 
+  TWD_measuring_step_old : BYTE;  //watchdogtime measuring step old
+  TWD_measuring_step : BYTE;  //watchdogtime measuring step
+  TWD_measuring_last_step : BYTE;  //watchdogtime measuring last step
+  TWD_measuring_value : INT;  //watchdogtime measuring value
+  TWD_measuring_last_value : INT;  //watchdogtime measuring last value
+  TWD_Setpoint_Step_req_measuring : Array[1..255] of BOOL;  //Setpoint watchdogtime step request measuring
+  TWD_Setpoint_Step_measured : Array[1..255] of BOOL;  //Setpoint watchdogtime step measured
+  TWD_Setpoint_Step : Array[1..255] of INT;  //Setpoint watchdogtime step
+  TWD_Last_Value_Step : Array[1..255] of INT;  //Last value time step
+END_STRUCT
+END_TYPE
